@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es-HN">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ultrasonidos y consultas médicas en Cofradía y Naco | Clínicas Médicas Dr. Tomás</title>
@@ -201,6 +202,8 @@ figcaption{margin:12px 0;font-weight:650}
 .hero img{height:clamp(205px,61vw,310px);object-position:center 44%}
 }
 </style>
+</head>
+<body>
 <header><a href="#" class="brand"><img src="logo.webp" alt=""><span><small>Clínicas Médicas</small>Dr. Tomás</span></a>
 <nav><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a><a class="button" href="#sedes">Pedir cita ↗</a></nav></header>
 <main>
@@ -310,4 +313,4 @@ function selectService(name){
 }
 document.querySelectorAll('.choose').forEach(a=>a.onclick=()=>selectService(a.dataset.name||a.closest('details').querySelector('summary').textContent));
 chosen.querySelector('button').onclick=()=>selectService('');
-</script></html>
+</script></body></html>
