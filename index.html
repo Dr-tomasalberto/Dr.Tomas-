@@ -2,8 +2,75 @@
 <html lang="es-HN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Consulta y ultrasonidos en Cofradía y Naco | Clínicas Médicas Dr. Tomás</title>
+<title>Ultrasonidos y consultas médicas en Cofradía y Naco | Clínicas Médicas Dr. Tomás</title>
 <meta name="description" content="Consulta general, control prenatal y ultrasonidos en Cofradía y Naco, Cortés. Encontrá tu sede y solicitá tu cita por WhatsApp.">
+<link rel="canonical" href="https://clinicasdrtomas.netlify.app/">
+<link rel="icon" href="/logo.webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clínicas Médicas Dr. Tomás">
+<meta property="og:url" content="https://clinicasdrtomas.netlify.app/">
+<meta property="og:title" content="Clínicas Médicas Dr. Tomás | Cofradía y Naco">
+<meta property="og:description" content="Ultrasonidos, consulta médica y control prenatal en Cortés. Elegí tu sede y pedí cita por WhatsApp.">
+<meta property="og:image" content="https://clinicasdrtomas.netlify.app/control-familiar.webp">
+<meta property="og:image:alt" content="Imagen ilustrativa de una consulta familiar">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://clinicasdrtomas.netlify.app/#clinicas",
+      "name": "Clínicas Médicas Dr. Tomás",
+      "url": "https://clinicasdrtomas.netlify.app/",
+      "logo": "https://clinicasdrtomas.netlify.app/logo.webp",
+      "sameAs": [
+        "https://www.facebook.com/clinicasmedicastomas",
+        "https://www.tiktok.com/@dr.tomas_cm"
+      ],
+      "department": [
+        {
+          "@id": "https://clinicasdrtomas.netlify.app/#cofradia"
+        },
+        {
+          "@id": "https://clinicasdrtomas.netlify.app/#naco"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://clinicasdrtomas.netlify.app/#cofradia",
+      "name": "Clínicas Médicas Dr. Tomás — Cofradía",
+      "url": "https://clinicasdrtomas.netlify.app/#cofradia",
+      "telephone": "+50487453861",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Barrio El Centro, a la par de la Distrital",
+        "addressLocality": "Cofradía",
+        "addressRegion": "Cortés",
+        "addressCountry": "HN"
+      },
+      "parentOrganization": {
+        "@id": "https://clinicasdrtomas.netlify.app/#clinicas"
+      }
+    },
+    {
+      "@type": "MedicalClinic",
+      "@id": "https://clinicasdrtomas.netlify.app/#naco",
+      "name": "Clínicas Médicas Dr. Tomás — Naco",
+      "url": "https://clinicasdrtomas.netlify.app/#naco",
+      "telephone": "+50496377869",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Barrio El Centro, frente a Pollo Express",
+        "addressLocality": "Naco",
+        "addressRegion": "Cortés",
+        "addressCountry": "HN"
+      },
+      "parentOrganization": {
+        "@id": "https://clinicasdrtomas.netlify.app/#clinicas"
+      }
+    }
+  ]
+}</script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;color:#113f40;background:#fffdf8;font:17px/1.55 system-ui,sans-serif}
@@ -139,7 +206,7 @@ figcaption{margin:12px 0;font-weight:650}
 <section class="hero">
 <div><span class="label">Medicina con ética · Desde 2004</span>
 <h1>La salud de tu familia, <em>cerca de vos.</em></h1>
-<p>Consulta general, control prenatal y ultrasonidos en Cofradía y Naco, Cortés.</p>
+<p>Consulta médica general, control prenatal y ultrasonidos en Cofradía y Naco, Cortés.</p>
 <div class="actions"><strong style="width:100%">Pedí tu cita por WhatsApp</strong><a class="button" aria-label="WhatsApp Cofradía" href="https://wa.me/50487453861?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Cofrad%C3%ADa.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">Cofradía ↗</a><a class="button" aria-label="WhatsApp Naco" href="https://wa.me/50496377869?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Naco.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">Naco ↗</a><a style="width:100%" href="https://doctorpad.com/Alberto_Cceres_224595">Agendar en DoctorPad ↗</a></div></div>
 <img alt="Madre e hija en un control médico, imagen ilustrativa" fetchpriority="high" src="control-familiar.webp">
 </section>
@@ -174,11 +241,11 @@ figcaption{margin:12px 0;font-weight:650}
 </details></section>
 <section id="sedes"><h2>Elegí tu clínica</h2><div hidden id="chosen"><span></span> <button type="button">Quitar selección</button></div>
 <div class="grid">
-<article><h3>Cofradía</h3><p>Barrio El Centro, a la par de la Distrital.</p>
+<article id="cofradia"><h3>Cofradía</h3><p>Barrio El Centro, a la par de la Distrital.</p>
 <div class="actions"><a class="button" href="https://wa.me/50487453861?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Cofrad%C3%ADa.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">WhatsApp ↗</a>
 <a href="tel:+50487453861">Llamar al 8745-3861</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dr.%20Tom%C3%A1s%2C%20Barrio%20El%20Centro%2C%20Cofrad%C3%ADa%2C%20Cort%C3%A9s%2C%20Honduras">Buscar en Maps ↗</a></div></article>
-<article><h3>Naco</h3><p>Barrio El Centro, frente a Pollo Express.</p>
+<article id="naco"><h3>Naco</h3><p>Barrio El Centro, frente a Pollo Express.</p>
 <div class="actions"><a class="button" href="https://wa.me/50496377869?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Naco.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">WhatsApp ↗</a>
 <a href="tel:+50496377869">Llamar al 9637-7869</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dr.%20Tom%C3%A1s%2C%20Barrio%20El%20Centro%2C%20Naco%2C%20Cort%C3%A9s%2C%20Honduras">Buscar en Maps ↗</a></div></article>
