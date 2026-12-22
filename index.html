@@ -43,6 +43,7 @@
       "name": "Clínicas Médicas Dr. Tomás — Cofradía",
       "url": "https://clinicasdrtomas.netlify.app/#cofradia",
       "telephone": "+50487453861",
+      "openingHours": "Mo-Sa 08:30-13:30",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Barrio El Centro, a la par de la Distrital",
@@ -60,6 +61,7 @@
       "name": "Clínicas Médicas Dr. Tomás — Naco",
       "url": "https://clinicasdrtomas.netlify.app/#naco",
       "telephone": "+50496377869",
+      "openingHours": "Mo-Sa 13:30-16:15",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Barrio El Centro, frente a Pollo Express",
@@ -201,6 +203,10 @@ figcaption{margin:12px 0;font-weight:650}
 .quick a:last-child{grid-column:1/-1}
 .hero img{height:clamp(205px,61vw,310px);object-position:center 44%}
 }
+#sedes article{scroll-margin-top:32px}
+#sedes article:target{outline:3px solid #b46b31;background:#fff6e8}
+#sedes article strong{font-size:16px}
+#sedes article:target h3:after{content:"Sede seleccionada";display:block;font:600 14px system-ui;letter-spacing:0;color:#8a431d;margin-top:7px}
 </style>
 </head>
 <body>
@@ -245,16 +251,16 @@ figcaption{margin:12px 0;font-weight:650}
 </details></section>
 <section id="sedes"><h2>Elegí tu clínica</h2><div hidden id="chosen"><span></span> <button type="button">Quitar selección</button></div>
 <div class="grid">
-<article id="cofradia"><h3>Cofradía</h3><p>Barrio El Centro, a la par de la Distrital.</p>
+<article id="cofradia"><h3>Sede <span>Cofradía</span></h3><strong>Lunes a sábado · 8:30 a. m. a 1:30 p. m.</strong><p>Barrio El Centro, a la par de la Distrital.</p>
 <div class="actions"><a class="button" href="https://wa.me/50487453861?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Cofrad%C3%ADa.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">WhatsApp ↗</a>
 <a href="tel:+50487453861">Llamar al 8745-3861</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dr.%20Tom%C3%A1s%2C%20Barrio%20El%20Centro%2C%20Cofrad%C3%ADa%2C%20Cort%C3%A9s%2C%20Honduras">Buscar en Maps ↗</a></div></article>
-<article id="naco"><h3>Naco</h3><p>Barrio El Centro, frente a Pollo Express.</p>
+<article id="naco"><h3>Sede <span>Naco</span></h3><strong>Lunes a sábado · 1:30 a 4:15 p. m.</strong><p>Barrio El Centro, frente a Pollo Express.</p>
 <div class="actions"><a class="button" href="https://wa.me/50496377869?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Naco.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">WhatsApp ↗</a>
 <a href="tel:+50496377869">Llamar al 9637-7869</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dr.%20Tom%C3%A1s%2C%20Barrio%20El%20Centro%2C%20Naco%2C%20Cort%C3%A9s%2C%20Honduras">Buscar en Maps ↗</a></div></article>
 </div>
-<aside>Para reservar, indicá el servicio y el día que preferís. Esperá la confirmación de la clínica y evitá enviar resultados o expedientes por redes sociales.</aside>
+<aside>Ambas sedes cierran los domingos. Para reservar, indicá el servicio y el día que preferís. Esperá la confirmación de la clínica y evitá enviar resultados o expedientes por redes sociales.</aside>
 </section>
 <section id="historia"><span class="label">Medicina con ética</span><h2>Nuestra historia</h2>
 <div class="grid"><div><h3>2004 · Cofradía</h3><p>En el barrio El Centro de Cofradía abrimos nuestra primera clínica. Allí empezamos a atender a las familias de la comunidad.</p></div>
@@ -307,7 +313,7 @@ function selectService(name){
  chosen.querySelector('span').textContent='Servicio: '+name;
  document.querySelectorAll('#sedes article').forEach(card=>{
  const link=card.querySelector('.button'), url=new URL(link.href);
- url.searchParams.set('text','Hola, quisiera solicitar una cita'+(name?' para '+name.toLowerCase():'')+' en '+card.querySelector('h3').textContent+'. ¿Qué horarios tienen disponibles?');
+ url.searchParams.set('text','Hola, quisiera solicitar una cita'+(name?' para '+name.toLowerCase():'')+' en '+card.querySelector('h3 span').textContent+'. ¿Qué horarios tienen disponibles?');
  link.href=url.href;
  });
 }
