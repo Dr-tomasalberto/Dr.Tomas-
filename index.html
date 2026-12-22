@@ -102,24 +102,36 @@ figure{margin:0;min-width:0}
 video{width:100%;aspect-ratio:720/416;display:block;background:#093f40;border-radius:16px}
 figcaption{margin:12px 0;font-weight:650}
 @media(max-width:520px){.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}.quick a{padding:7px 0}}
-.professional{scroll-margin-top:20px;background:#f7f5ee;border-radius:22px;padding:clamp(22px,4vw,46px);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(22px,4vw,50px);align-items:center}
-.professional .doctor{font-size:clamp(33px,3.5vw,44px);margin:12px 0 16px}
-#medico h3{font-size:26px;margin-top:0}
-#medico p{margin:0 0 22px}
-#medico ul{padding:0;list-style:none;margin:0}
-#medico li{padding:12px 0;border-top:1px solid #cad9d3;font-size:16px}
-#medico li span{display:block;color:#455e58;font-size:15px}
-#medico .initials{display:grid;place-items:center;border-radius:50%;background:#0b4141;color:#ffce9b;width:76px;height:76px;font:32px Georgia;margin-bottom:18px}
-@media(max-width:800px){.professional{grid-template-columns:1fr}}
-@media(max-width:520px){}
 #pacientes{scroll-margin-top:20px}
 #pacientes p{max-width:720px}
 .album{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:14px}
 .album img{display:block;width:100%;height:auto;border-radius:16px}
 .album img:nth-child(2n){margin-top:26px}
 @media(max-width:760px){.album{grid-template-columns:1fr 1fr;gap:10px}.album img:nth-child(2n){margin-top:0}}
-#medico{scroll-margin-top:20px}.professional details{border:0;padding:0}.professional summary{padding:14px 0;border-bottom:1px solid #cad9d3}.hero .actions{gap:12px}.hero .button:hover{background:white}.professional .doctor{font-size:clamp(26px,3vw,36px)}.hero>div{padding:7%}
+.hero .actions{gap:12px}.hero .button:hover{background:white}.hero>div{padding:7%}
 @media(max-width:480px){.hero .button{padding:12px 15px}.hero img{height:160px}.hero p{margin-bottom:14px}}
+#servicios{margin-bottom:6px}
+#estudios{padding:0;border:1px solid #cedfd8;border-radius:20px;background:#f4f9f7}
+#estudios summary{padding:12px 24px 12px 12px;gap:24px;font:normal clamp(25px,3.3vw,38px)/1.1 Georgia}
+#estudios summary:hover{color:#126961}
+#estudios summary img{border-radius:12px;object-fit:cover}
+#estudios summary:after{display:grid;place-items:center;flex:none;border-radius:50%;background:#105b54;color:white;width:42px;height:42px}
+#estudios small{display:block;font:600 14px system-ui;color:#14645c;margin-top:7px}
+#estudios .label{margin-bottom:5px}
+#estudios p{margin:12px 20px;max-width:75ch}
+#estudios .catalog{padding:0 14px;margin-bottom:14px}
+#estudios .group{background:#fff}
+#estudios a{margin-left:0}
+@media(max-width:600px){
+#estudios summary{gap:10px;padding:10px;font-size:22px}
+#estudios summary img{width:22%;height:98px}
+#estudios summary:after{width:30px;height:30px;font-size:21px}
+#estudios small{font-size:13px}
+#estudios .label{letter-spacing:1px;font-size:10px}
+#estudios .catalog{padding:0 8px;grid-template-columns:1fr}
+.quick a:last-child{grid-column:1/-1}
+.hero img{height:clamp(205px,61vw,310px);object-position:center 44%}
+}
 </style>
 <header><a href="#" class="brand"><img src="logo.webp" alt=""><span><small>Clínicas Médicas</small>Dr. Tomás</span></a>
 <nav><a href="#servicios">Servicios</a><a href="#sedes">Sedes</a><a class="button" href="#sedes">Pedir cita ↗</a></nav></header>
@@ -129,9 +141,9 @@ figcaption{margin:12px 0;font-weight:650}
 <h1>La salud de tu familia, <em>cerca de vos.</em></h1>
 <p>Consulta general, control prenatal y ultrasonidos en Cofradía y Naco, Cortés.</p>
 <div class="actions"><strong style="width:100%">Pedí tu cita por WhatsApp</strong><a class="button" aria-label="WhatsApp Cofradía" href="https://wa.me/50487453861?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Cofrad%C3%ADa.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">Cofradía ↗</a><a class="button" aria-label="WhatsApp Naco" href="https://wa.me/50496377869?text=Hola%2C%20quisiera%20solicitar%20una%20cita%20en%20Naco.%20%C2%BFQu%C3%A9%20horarios%20tienen%20disponibles%3F">Naco ↗</a><a style="width:100%" href="https://doctorpad.com/Alberto_Cceres_224595">Agendar en DoctorPad ↗</a></div></div>
-<img alt="Madre e hija sonriendo, imagen ilustrativa" fetchpriority="high" src="familia.webp">
+<img alt="Madre e hija en un control médico, imagen ilustrativa" fetchpriority="high" src="control-familiar.webp">
 </section>
-<nav class="quick" aria-label="Explorá la clínica"><a href="#ultrasonidos">Ultrasonidos</a><a href="#historia">Nuestra historia</a><a href="#medico">Equipo médico</a><a href="#pacientes">Nuestros pacientes</a><a href="#videos">Videos</a><a href="#sedes">Cómo llegar</a></nav>
+<nav class="quick" aria-label="Explorá la clínica"><a href="#ultrasonidos">Ultrasonidos</a><a href="#historia">Nuestra historia</a><a href="#pacientes">Nuestros pacientes</a><a href="#videos">Videos</a><a href="#sedes">Cómo llegar</a></nav>
 <section id="servicios"><div class="find"><h2>¿Qué necesitás?</h2><input id="search" type="search" aria-label="Buscar servicio" placeholder="Buscá un servicio o estudio"></div>
 <p id="empty" role="status" hidden>¿No encontrás tu estudio? <a href="#sedes">Consultá en tu sede</a>.</p>
 <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a5 5 0 0 0 10 0V3M3 3h4M13 3h4M10 13v2a5 5 0 0 0 10 0v-3M18 10a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></svg>Consulta general y familiar</summary><p>Atención para niños, adultos y adultos mayores. También ofrecemos controles de niño sano, curaciones y suturas.</p><a href="#sedes" class="choose">Pedir cita para consulta general y familiar →</a></details>
@@ -140,7 +152,8 @@ figcaption{margin:12px 0;font-weight:650}
 <details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9a7 7 0 1 0 14 0a7 7 0 1 0-14 0M12 16v7M9 20h6"/></svg>Salud de la mujer</summary><p>Citología cervical y colposcopía. Contactá a la clínica para confirmar la disponibilidad y las indicaciones previas.</p><a href="#sedes" class="choose">Pedir cita para salud de la mujer →</a></details>
 </section>
 <section id="ultrasonidos">
-<span class="label">Ecografía · USG</span><h2>Tipos de ultrasonido</h2>
+<details id="estudios">
+<summary><img loading="lazy" src="ecografia.webp" alt="" width="190" height="112"><span><span class="label">Ecografía · USG</span>Tipos de ultrasonido<small id="cantidad">Ver los 16 estudios</small></span></summary>
 <p>Elegí el estudio que te indicaron y luego la sede. Por WhatsApp podés confirmar la disponibilidad y preguntar cómo prepararte.</p>
 <div class="catalog"><div class="group"><h3>Embarazo</h3><a class="choose study" href="#sedes" data-name="Ultrasonido obstétrico">Obstétrico</a>
 <a class="choose study" href="#sedes" data-name="Ultrasonido estructural fetal">Estructural fetal</a>
@@ -158,7 +171,7 @@ figcaption{margin:12px 0;font-weight:650}
 <div class="group"><h3>Articulaciones</h3><a class="choose study" href="#sedes" data-name="Ultrasonido de hombro">De hombro</a>
 <a class="choose study" href="#sedes" data-name="Ultrasonido de rodilla">De rodilla</a></div>
 <div class="group"><h3>Niños y niñas</h3><a class="choose study" href="#sedes" data-name="Ultrasonido pediátrico">Pediátrico</a></div></div>
-</section>
+</details></section>
 <section id="sedes"><h2>Elegí tu clínica</h2><div hidden id="chosen"><span></span> <button type="button">Quitar selección</button></div>
 <div class="grid">
 <article><h3>Cofradía</h3><p>Barrio El Centro, a la par de la Distrital.</p>
@@ -175,18 +188,6 @@ figcaption{margin:12px 0;font-weight:650}
 <section id="historia"><span class="label">Medicina con ética</span><h2>Nuestra historia</h2>
 <div class="grid"><div><h3>2004 · Cofradía</h3><p>En el barrio El Centro de Cofradía abrimos nuestra primera clínica. Allí empezamos a atender a las familias de la comunidad.</p></div>
 <div><h3>2018 · Naco</h3><p>Con la apertura de nuestra segunda sede, acercamos la consulta a las familias de Naco. Una de las mayores alegrías de nuestro trabajo es acompañar a las mamás durante el embarazo y después ver crecer a sus hijos en los controles.</p></div></div></section>
-<section id="medico"><h2>Equipo médico</h2><div class="professional">
-<div><div class="initials" aria-hidden="true">AC</div><span class="label">Medicina general y ecografía</span>
-<h3 class="doctor">Dr. Alberto José Cáceres Mejía</h3>
-<p>Consulta general para niños y adultos, control prenatal y ultrasonidos en Cofradía y Naco.</p>
-<a class="button" href="#sedes">Elegir sede y pedir cita →</a></div>
-<details><summary>Trayectoria y formación</summary>
-<ul>
-<li><strong>Médico y Cirujano</strong><span>Universidad Católica de Honduras (UNICAH)</span></li>
-<li><strong>Posgrado de Especialización en Ultrasonografía Ginecológica y Obstétrica</strong><span>Universidad de San Carlos de Guatemala (USAC) · Práctica en el Hospital General San Juan de Dios</span></li>
-<li><strong>Maestría en Gestión de Servicios de la Salud</strong><span>Universidad Tecnológica Centroamericana (UNITEC)</span></li>
-<li><strong>Docente de Histología</strong><span>Universidad Católica de Honduras (UNICAH)</span></li>
-</ul></details></div></section>
 <section id="pacientes" aria-labelledby="familias"><span class="label">En consulta</span>
 <h2 id="familias">Nuestros pacientes</h2>
 <p>A algunas de estas familias las acompañamos desde los primeros controles del embarazo. Hoy nos emociona volver a verlas y conocer a los pequeños que antes veíamos en el ultrasonido. Gracias por confiar en nosotros.</p>
@@ -201,6 +202,12 @@ figcaption{margin:12px 0;font-weight:650}
 <figure><video controls playsinline preload="metadata" aria-labelledby="v1" src="ultrasonido.mp4"></video><figcaption id="v1">Qué confirmar antes de tu ultrasonido</figcaption></figure></div></section></main>
 <footer><strong>Clínicas Médicas Dr. Tomás</strong><nav><a href="https://www.facebook.com/clinicasmedicastomas">Facebook ↗</a><a href="https://www.tiktok.com/@dr.tomas_cm">TikTok ↗</a><a href="#sedes">Contacto ↑</a></nav></footer>
 <script>
+const studiesMenu=document.getElementById('estudios'), countLabel=document.getElementById('cantidad');
+let studyCount=16;
+function describeStudies(){
+ countLabel.textContent=studiesMenu.open?'Ocultar estudios':studyCount===1?'Ver 1 estudio':studyCount===16?'Ver los 16 estudios':'Ver '+studyCount+' estudios';
+}
+studiesMenu.ontoggle=describeStudies;
 const search=document.querySelector('#search'), rows=[...document.querySelectorAll('#servicios details')];
 const clean=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
 search.oninput=()=>{
@@ -215,10 +222,14 @@ search.oninput=()=>{
  a.hidden=!clean(keywords).includes(q)&&!clean(a.textContent).includes(q);
  });
  document.querySelectorAll('.group').forEach(g=>g.hidden=!g.querySelector('.study:not([hidden])'));
- document.querySelector('#ultrasonidos').hidden=!studies.some(a=>!a.hidden);
+ studyCount=studies.filter(a=>!a.hidden).length;
+ document.querySelector('#ultrasonidos').hidden=!studyCount;
+ studiesMenu.open=!!q&&studyCount>0;
+ describeStudies();
  document.querySelector('#empty').hidden=[...rows,...studies].some(row=>!row.hidden);
 };
-document.querySelector('.quick a[href="#ultrasonidos"]').onclick=()=>{search.value='';search.oninput()};
+document.querySelector('.quick a[href="#ultrasonidos"]').onclick=()=>{search.value='';search.oninput();studiesMenu.open=true};
+if(location.hash==='#ultrasonidos') studiesMenu.open=true;
 const chosen=document.querySelector('#chosen');
 function selectService(name){
  chosen.hidden=!name;
